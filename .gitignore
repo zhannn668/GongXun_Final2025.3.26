@@ -1,0 +1,19 @@
+# MDK 临时文件
+MDK-ARM/*.uvguix*
+MDK-ARM/*.bak
+MDK-ARM/*.htm
+
+# Keil 输出
+MDK-ARM/Objects/
+MDK-ARM/DebugConfig/
+MDK-ARM/List/
+
+# VSCode
+.vscode/
+
+# 编译输出
+*.o
+*.axf
+*.map
+*.lst
+*.log
